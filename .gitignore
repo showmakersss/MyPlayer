@@ -1,0 +1,19 @@
+# Local build output
+/bin/
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeUserPresets.json
+
+# Local editor and Qt Creator settings
+/.vscode/
+/.idea/
+*.user
+*.user.*
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
